@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" width="420" height="120">
+  <rect width="420" height="120" fill="#F7EEE2"/>
+  <g transform="translate(16,24) scale(0.6)">
+    <rect width="120" height="120" rx="26" fill="#17203A"/>
+    <path d="M28 98V56a32 32 0 0 1 64 0v42" fill="none" stroke="#E3A33C" stroke-width="9" stroke-linecap="round"/>
+    <path d="M24 98h72" stroke="#E3A33C" stroke-width="9" stroke-linecap="round"/>
+    <path d="M60 34l5 11.6L76.6 50 65 55l-5 11.6L55 55 43.4 50 55 45.6z" fill="#F7EEE2"/>
+  </g>
+  <text x="392" y="62" text-anchor="end" font-family="Noto Kufi Arabic, Tahoma, sans-serif" font-size="36" font-weight="700" fill="#17203A">بيت فريدة</text>
+  <text x="392" y="90" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="3" fill="#8B7A66">BEIT FARIDA</text>
+</svg>
